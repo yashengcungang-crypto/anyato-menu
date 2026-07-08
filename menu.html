@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>出店メニュー紹介 | あんやと祭り 2026</title>
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+  <!-- Background decorative light / fireworks -->
+  <div class="background-decorations">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+  </div>
+
+  <!-- Header section matching the flyer poster theme -->
+  <header class="menu-header">
+    <div class="header-content">
+      <span class="festival-date">2026.8.23(日) 開催</span>
+      <h1 class="festival-title">
+        <span class="title-sub">尾張町</span>
+        <span class="title-main">あんやと祭り</span>
+        <span class="title-badge">出店メニュー</span>
+      </h1>
+      <p class="header-intro">
+        こだわり自慢の料理が集結！スマホ片手に、美味しいお祭り夜市をお楽しみください。
+      </p>
+    </div>
+  </header>
+
+  <!-- Preparation Notice Banner -->
+  <div class="notice-banner">
+    <div class="notice-content">
+      <span class="notice-emoji">🏮</span>
+      <p class="notice-text">
+        <strong>【お知らせ】</strong>2026年度のメニュー情報はただいま準備中です！表示されている写真や価格は昨年度のイメージとなります。開催に向けて随時更新されますのでお楽しみに！
+      </p>
+    </div>
+  </div>
+
+  <!-- Sticky Store Navigation (Tabs) -->
+  <nav class="store-nav">
+    <div class="nav-container">
+      <a href="#store-sushitang" class="nav-item active" onclick="activateTab(this)">
+        <span class="nav-genre">台湾料理</span>
+        <span class="nav-name">四知堂</span>
+      </a>
+      <a href="#store-sonrissa" class="nav-item" onclick="activateTab(this)">
+        <span class="nav-genre">スペインバル</span>
+        <span class="nav-name">ソンリッサ</span>
+      </a>
+      <a href="#store-sweet甘" class="nav-item" onclick="activateTab(this)">
+        <span class="nav-genre">甘味処</span>
+        <span class="nav-name">カフェ甘</span>
+      </a>
+      <a href="#store-budoukan" class="nav-item" onclick="activateTab(this)">
+        <span class="nav-genre">酒・茶屋</span>
+        <span class="nav-name">BUDOUKAN</span>
+      </a>
+      <a href="#store-marishuke" class="nav-item" onclick="activateTab(this)">
+        <span class="nav-genre">小皿中華</span>
+        <span class="nav-name">マリシュケ</span>
+      </a>
+      <a href="#store-kodomoen" class="nav-item" onclick="activateTab(this)">
+        <span class="nav-genre">縁日</span>
+        <span class="nav-name">おやじの会</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Main Menu Grid -->
+  <main class="menu-container">
+
+    <!-- STORE: 四知堂 -->
+    <section id="store-sushitang" class="store-section">
+      <div class="store-header">
+        <div class="store-info">
+          <span class="store-genre-badge">台湾料理</span>
+          <h2 class="store-title-h2">四知堂 <span class="store-title-sub">(スーチータン)</span></h2>
+        </div>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Item 1 (With Image) -->
+        <div class="menu-card featured">
+          <div class="menu-image-container">
+            <img src="assets/luoloufan.png" alt="ルーローハン" class="menu-image">
+            <span class="menu-badge hot">大人気</span>
+          </div>
+          <div class="menu-details">
+            <h3 class="menu-name">ルーローハン</h3>
+            <p class="menu-desc">じっくり煮込んだとろとろの豚バラ肉に、五香粉の甘い香りがそそる本場台湾仕込みの逸品。味付け煮卵と青菜添え。</p>
+            <div class="menu-price-row">
+              <span class="price-symbol">¥</span>
+              <span class="price-val">800</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 (With Image) -->
+        <div class="menu-card featured">
+          <div class="menu-image-container">
+            <img src="assets/sweetpotato_balls.png" alt="さつまいもボール" class="menu-image">
+            <span class="menu-badge">おすすめ</span>
+          </div>
+          <div class="menu-details">
+            <h3 class="menu-name">さつまいもボール</h3>
+            <p class="menu-desc">台湾夜市の大定番「地瓜球」！外はサクッと、中はもちもちとした食感とさつまいもの優しい甘さがクセになります。</p>
+            <div class="menu-price-row">
+              <span class="price-symbol">¥</span>
+              <span class="price-val">600</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text-only items -->
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <h3 class="menu-name">水餃子</h3>
+            <p class="menu-desc">もちもちの皮からジューシーな肉汁が溢れる特製水餃子。</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <h3 class="menu-name">台湾ビール / 各種ジュース</h3>
+            <p class="menu-desc">お料理にぴったりのすっきりした台湾ビールと、冷たいソフトドリンク。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORE: ソンリッサ -->
+    <section id="store-sonrissa" class="store-section">
+      <div class="store-header">
+        <div class="store-info">
+          <span class="store-genre-badge">スペインバル</span>
+          <h2 class="store-title-h2">ソンリッサ <span class="store-title-sub">(Sonrissa)</span></h2>
+        </div>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Item 1 (With Image) -->
+        <div class="menu-card featured">
+          <div class="menu-image-container">
+            <img src="assets/paella.png" alt="特製パエリア" class="menu-image">
+            <span class="menu-badge hot">限定数あり</span>
+          </div>
+          <div class="menu-details">
+            <h3 class="menu-name">特製パエリア</h3>
+            <p class="menu-desc">海鮮の旨味がぎゅっとお米に染み込んだ本格パエリア。エビやムール貝を贅沢に使用し、華やかに仕上げました。</p>
+            <div class="menu-price-row">
+              <span class="price-symbol">¥</span>
+              <span class="price-val">1,200</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 (With Image) -->
+        <div class="menu-card featured">
+          <div class="menu-image-container">
+            <img src="assets/sausage.png" alt="イベリコ豚のソーセージ" class="menu-image">
+          </div>
+          <div class="menu-details">
+            <h3 class="menu-name">イベリコ豚のソーセージ</h3>
+            <p class="menu-desc">噛むたびに最高級イベリコ豚の甘みと極上の脂がじゅわっと口いっぱいに広がる、極太ジューシーソーセージ。</p>
+            <div class="menu-price-row">
+              <span class="price-symbol">¥</span>
+              <span class="price-val">700</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 (With Image) -->
+        <div class="menu-card featured">
+          <div class="menu-image-container">
+            <img src="assets/cheesecake.png" alt="フローズンバスクチーズケーキ" class="menu-image">
+            <span class="menu-badge sweet">スイーツ</span>
+          </div>
+          <div class="menu-details">
+            <h3 class="menu-name">フローズンバスクチーズケーキ</h3>
+            <p class="menu-desc">濃厚でクリーミーな味わいはそのままに、ひんやり冷たくフローズンで仕上げた、夏の夜祭にぴったりなチーズケーキ。</p>
+            <div class="menu-price-row">
+              <span class="price-symbol">¥</span>
+              <span class="price-val">500</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORE: カフェ甘 -->
+    <section id="store-sweet甘" class="store-section">
+      <div class="store-header">
+        <div class="store-info">
+          <span class="store-genre-badge">甘味処</span>
+          <h2 class="store-title-h2">カフェ甘 <span class="store-title-sub">(越山甘清堂)</span></h2>
+        </div>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <div class="tag-row"><span class="menu-badge sweet">特製</span></div>
+            <h3 class="menu-name">金沢どら焼きアイス</h3>
+            <p class="menu-desc">老舗和菓子店「越山甘清堂」ならではの上品な餡と、冷たいアイスをモチモチのどら焼き皮で包みました。</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <h3 class="menu-name">レモンソーダ / ブルーベリーソーダ</h3>
+            <p class="menu-desc">果実の爽やかさが口いっぱいに広がる、見た目も鮮やかでフォトジェニックな炭酸ドリンク。</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <h3 class="menu-name">ふわふわかき氷</h3>
+            <p class="menu-desc">お祭りの定番！特製シロップでいただく、夏の夜涼みに嬉しい極上かき氷。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORE: BUDOUKAN -->
+    <section id="store-budoukan" class="store-section">
+      <div class="store-header">
+        <div class="store-info">
+          <span class="store-genre-badge">酒茶屋</span>
+          <h2 class="store-title-h2">BUDOUKAN <span class="store-title-sub">金沢本店</span></h2>
+        </div>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <div class="tag-row"><span class="menu-badge drink">アルコール</span></div>
+            <h3 class="menu-name">生ビール</h3>
+            <p class="menu-desc">冷え冷えのサーバーから注ぐ、のどごし抜群の定番ビール！屋台料理との相性抜群。</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <div class="tag-row"><span class="menu-badge drink">アルコール</span></div>
+            <h3 class="menu-name">ハイボール / レモンサワー</h3>
+            <p class="menu-desc">シュワっと弾ける強炭酸で、お祭り気分を一層盛り上げる爽快サワー＆ウイスキー。</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <div class="tag-row"><span class="menu-badge drink">地物</span></div>
+            <h3 class="menu-name">加賀棒茶ハイ</h3>
+            <p class="menu-desc">金沢名産のすっきりと香ばしい加賀棒茶で割った、食事に一番合うお茶割りです。</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <h3 class="menu-name">ソフトドリンク各種</h3>
+            <p class="menu-desc">お子様やアルコールが飲めない方向けの冷たい各種冷茶・ソフトドリンク。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORE: マリシュケ -->
+    <section id="store-marishuke" class="store-section">
+      <div class="store-header">
+        <div class="store-info">
+          <span class="store-genre-badge">小皿中華</span>
+          <h2 class="store-title-h2">マリシュケ</h2>
+        </div>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <h3 class="menu-name">エリンギ焼き</h3>
+            <p class="menu-desc">旨味が強いエリンギをじっくりと香ばしく焼き上げ、特製スパイスで仕上げました。</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <h3 class="menu-name">冷やし野菜 of チリソース</h3>
+            <p class="menu-desc">ピリ辛で酸味の効いたチリソースが、冷たい夏野菜の美味しさを引き立てる涼やかな中華前菜。</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <h3 class="menu-name">水晶鶏サラダ</h3>
+            <p class="menu-desc">ツルッと喉越しのよい水晶鶏をさっぱりドレッシングでいただく、ヘルシーで上品なサラダ。</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <h3 class="menu-name">青ザーサイ</h3>
+            <p class="menu-desc">新鮮なザーサイならではのシャキシャキとした食感とごま油の風味が堪らない、お酒のお供に最適な一品。</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <h3 class="menu-name">ドリンクメニュー</h3>
+            <p class="menu-desc">マンゴージュース / スパークリングワイン / ソイミルクコーヒーなど、一味違ったドリンクをご用意。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORE: まことこども園 おやじの会 -->
+    <section id="store-kodomoen" class="store-section">
+      <div class="store-header">
+        <div class="store-info">
+          <span class="store-genre-badge">子供から大人まで</span>
+          <h2 class="store-title-h2">まことこども園 <span class="store-title-sub">おやじの会</span></h2>
+        </div>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <div class="tag-row"><span class="menu-badge">定番</span></div>
+            <h3 class="menu-name">パリッとジューシーフランクフルト</h3>
+            <p class="menu-desc">お祭りといったらこれ！ケチャップとマスタードをたっぷりかけてどうぞ。</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <h3 class="menu-name">ひんやりかき氷</h3>
+            <p class="menu-desc">カラフルなシロップをかけて、火照った体をすずしくクールダウン！</p>
+          </div>
+        </div>
+
+        <div class="menu-card simple">
+          <div class="menu-details">
+            <div class="tag-row"><span class="menu-badge sweet">アミューズ</span></div>
+            <h3 class="menu-name">縁日ゲームコーナー</h3>
+            <p class="menu-desc">お子様が楽しめるミニゲーム！景品をたくさん用意してお待ちしています！</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer with Event Detail Info -->
+  <footer class="menu-footer">
+    <div class="footer-inner">
+      <p class="footer-accent-text">🏮 あんやと祭り 2026 🏮</p>
+      <table class="footer-table">
+        <tr>
+          <th>開催日時</th>
+          <td>2026年 8月23日(日) 18:00〜<br><small>(屋台販売は 17:00〜 開始します)</small></td>
+        </tr>
+        <tr>
+          <th>開催場所</th>
+          <td>尾張町交差点 山田時計店横</td>
+        </tr>
+      </table>
+      <div class="footer-notice">
+        ※売り切れ次第終了となるメニューがございます。お早めにお越しください。<br>
+        ※プレミアム商品券も各屋台でご利用いただけます！
+      </div>
+      <p class="footer-copyright">&copy; 尾張町商店街振興組合 All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // JavaScript to handle active tab changes based on scroll positions or clicks
+    function activateTab(clickedElement) {
+      // Remove active class from all nav items
+      const items = document.querySelectorAll('.nav-item');
+      items.forEach(item => item.classList.remove('active'));
+      
+      // Add active class to clicked element
+      clickedElement.classList.add('active');
+    }
+
+    // Scroll Spy: Automatically switch active tabs on scroll
+    window.addEventListener('scroll', () => {
+      const sections = document.querySelectorAll('.store-section');
+      const navItems = document.querySelectorAll('.nav-item');
+      
+      let currentSectionId = '';
+      const scrollPosition = window.scrollY + 120; // offset for sticky nav bar height
+
+      sections.forEach(section => {
+        const top = section.offsetTop;
+        const height = section.offsetHeight;
+        if (scrollPosition >= top && scrollPosition < top + height) {
+          currentSectionId = section.getAttribute('id');
+        }
+      });
+
+      if (currentSectionId) {
+        navItems.forEach(item => {
+          item.classList.remove('active');
+          if (item.getAttribute('href') === `#${currentSectionId}`) {
+            item.classList.add('active');
+            
+            // Scroll nav item into view (horizontal scrolling support)
+            const navContainer = document.querySelector('.nav-container');
+            const itemLeft = item.offsetLeft;
+            const itemWidth = item.offsetWidth;
+            const containerScrollLeft = navContainer.scrollLeft;
+            const containerWidth = navContainer.offsetWidth;
+
+            if (itemLeft < containerScrollLeft) {
+              navContainer.scrollTo({ left: itemLeft - 10, behavior: 'smooth' });
+            } else if (itemLeft + itemWidth > containerScrollLeft + containerWidth) {
+              navContainer.scrollTo({ left: itemLeft - containerWidth + itemWidth + 10, behavior: 'smooth' });
+            }
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
